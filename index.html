@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrollable Page with Video Background</title>
+    <style>
+        /* Reset default margin and padding */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        #fullscreen-video {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover; /* This is the key property */
+        }
+
+        /* Style for the content on top of the video */
+        .content {
+            position: relative;
+            z-index: 1; /* Ensures content is above the video */
+            color: rgb(104, 83, 194);
+            text-align: center;
+            padding: 20px; /* Add some padding */
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* Makes text more readable */
+        }
+
+        .hero-section {
+            height: 80vh; /* Make the first section take up most of the screen */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .hero-section h1 {
+            font-size: 4em;
+            margin-bottom: 0.2em;
+        }
+
+        .hero-section p {
+            font-size: 1.5em;
+        }
+
+        /* Added for scrollable content demonstration */
+        .scroll-section {
+            padding: 50px 20px;
+            background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background for readability */
+            margin: 40px auto;
+            max-width: 800px;
+            border-radius: 10px;
+        }
+
+        .scroll-section h2 {
+            font-size: 2.5em;
+        }
+
+        .scroll-section p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+         /* --- NEW CSS FOR THE COMIC GALLERY --- */
+        .comic-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px; /* Adds space between images */
+            margin-top: 30px;
+        }
+
+        .comic-gallery img {
+            height: 300px; /* Sets a uniform height */
+            width: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .comic-gallery img:hover {
+            transform: scale(1.05); /* Slight zoom effect on hover */
+        }
+        /* --- END OF NEW CSS --- */
+
+    </style>
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="fullscreen-video">
+        <source src="Anime_Video_Generation_Fly_Away.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+   <div class="content">
+     
+   </div>
+    <div class="content">
+        <div class="hero-section">
+             <h1>Welcome to  ADVENTUROUS world</h1>
+             <p>Scroll down to see more content</p>
+        </div>
+          
+        <div class="scroll-section">
+            <h2>Comic & Movie Showcase</h2>
+            <div class="comic-gallery">
+                <img src="71f2BjukL8L._SL1500_.jpg" alt="Crayon Shinchan Volume 7 comic cover">
+                <img src="MV5BM2U3OTkwYTMtZjZkYy00MTI2LWI1OTctOTUzYjAyMDgxNzJiXkEyXkFqcGdeQXVyMjExMzEyNTM@._V1_FMjpg_UX1000_.jpg" alt="Crayon Shinchan special preview edition cover">
+                <img src="OIP (1).webp" alt="Crayon Shinchan movie poster">
+                <img src="OIP.webp" alt="Crayon Shinchan movie poster 2">
+            </div>
+        </div>
+
+        <div class="scroll-section">
+            <h2>About This World</h2>
+            <p>
+                WELCOME TO THE ADVENTUROUS WORLD OF CRAYON DOREMON!!!!!
+            </p>
+        </div>
+
+        <div class="scroll-section">
+            <h2>More Information</h2>
+            <p>
+                DOREMON is a Japanese manga series written and illustrated by Fujiko F. Fujio. The series follows the adventures of a robotic cat named Doraemon, who travels back in time from the 22nd century to aid
+            </p>
+        </div>
+
+        <div class="scroll-section">
+            <h2>The End</h2>
+            <p>
+                Thank you for visiting this page!
+        </div>
+    </div>
+
+</body>
+</html>
